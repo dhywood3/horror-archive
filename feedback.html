@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Horror Archive</title>
+     <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Horror Archive</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shorts.html">Horror Shorts</a></li>
+                <li><a href="movies.html">Horror Movies</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-header">
+
+            <h2>Horror Feedback Form</h2>
+
+            <p>
+                Tell us your favorite horror movie and genre.
+            </p>
+
+        </section>
+
+        <section class="form-container">
+
+            <form id="feedbackForm">
+
+                <label for="name">Name:</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    required>
+
+                <label for="email">Email:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required>
+
+                <label for="genre">
+                    Favorite Horror Genre:
+                </label>
+
+                <select id="genre" name="genre" required>
+
+
+                    <option value="" disabled selected>
+                                Select a Genre
+                    </option>
+
+                    <option value="Psychological">
+                        Psychological
+                    </option>
+
+                    <option value="Supernatural">
+                        Supernatural
+                    </option>
+
+                    <option value="Slasher">
+                        Slasher
+                    </option>
+
+                    <option value="Monster">
+                        Monster
+                    </option>
+
+                </select>
+
+                <label for="movie">
+                    Favorite Horror Movie:
+                </label>
+
+                <input
+                    type="text"
+                    id="movie"
+                    name="movie"
+                     required>
+
+                <input
+                    type="submit"
+                    value="Submit Feedback">
+
+            </form>
+
+            <p id="message"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Horror Archive</p>
+    </footer>
+
+
+
+</body>
+</html>
